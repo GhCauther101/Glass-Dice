@@ -104,6 +104,8 @@ h1 {
 /* Clickable dice arena */
 .arena,
 .single-arena {
+  justify-content: center;
+  justify-items: center;
   cursor: pointer;
   margin-top: 50px;
   user-select: none;
@@ -595,20 +597,6 @@ h1 {
 .single-arena .scene {
   margin: 0 auto;
 }
-
-/* .result-line {
-  display: none;
-  margin: -12px 0 25px;
-  padding: 13px 10px;
-  border: 1px solid rgba(var(--rgb),.35);
-  border-radius: 12px;
-  background: rgba(var(--rgb),.09);
-  color: white;
-  font-size: 19px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  overflow-wrap: anywhere;
-} */
 
 .result-total {
   display: block;
