@@ -8,7 +8,6 @@ const rollBtn = $("rollBtn");
 const duelArena = $("duelArena");
 const singleArena = $("singleArena");
 const singleSettings = $("singleSettings");
-const resultLine = $("resultLine");
 
 // GAME MODE
 const duelModeBtn = $("duelModeBtn");
@@ -124,7 +123,6 @@ function buildSingleDice() {
         });
     }
 
-    resultLine.style.display = "none";
     statusEl.textContent = "Ready to roll?";
 }
 
@@ -147,8 +145,6 @@ function setMode(newMode) {
 
     duelModeBtn.classList.toggle("active", !isSingle);
     singleModeBtn.classList.toggle("active", isSingle);
-
-    resultLine.style.display = "none";
 
     rollBtn.textContent = isSingle
         ? "✦ ROLL DICE"
@@ -238,7 +234,6 @@ function animateDice(diceList, results, onComplete) {
     rolling = true;
     rollBtn.disabled = true;
 
-    resultLine.style.display = "none";
     statusEl.textContent = "Rolling...";
     statusEl.style.color = "#a1a1aa";
 
@@ -324,15 +319,6 @@ function rollSingle() {
 
     animateDice(singleDice, results, values => {
         const total = values.reduce((sum, value) => sum + value, 0);
-
-        resultLine.innerHTML = `
-        ${values.join(" - ")}
-        <span class="result-total">
-            ${values.length} DICE · TOTAL: ${total}
-        </span>
-        `;
-
-        resultLine.style.display = "block";
 
         statusEl.textContent = "Roll completed!";
         statusEl.style.color = "var(--accent)";

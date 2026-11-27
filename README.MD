@@ -2,7 +2,7 @@
   <img src="assets/icon/favicon.png" alt="Glass Dice Logo" width="120" />
   <h1>Glass Dice</h1>
   <p>A sleek, glassmorphic dice-rolling web application with customizable scenic backgrounds and themes.</p>
-  <img src="assets/screenshots/banner.jpg" alt="Glass Dicer App Preview Banner" width="850" />
+  <img src="assets/screenshots/banner.jpg" alt="Glass Dice App Preview" width="850" />
 </div>
 
 ## Features
@@ -26,7 +26,7 @@
 
 ## Project Structure
 ```text
-glass dicer/
+glass dice/
 ├── index.html          # Main application markup
 ├── style.css           # Glassmorphism styling and layout
 ├── app.js              # Dice logic and theme switching
@@ -49,7 +49,7 @@ glass dicer/
    ```
 2. **Navigate to the project folder:**
    ```bash
-   cd "glass dicer"
+   cd "glass dice"
    ```
 3. **Run the app:**
    Open `index.html` directly in your web browser, or serve it locally using an extension like VS Code Live Server.

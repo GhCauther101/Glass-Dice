@@ -594,7 +594,7 @@ h1 {
   margin: 0 auto;
 }
 
-.result-line {
+/* .result-line {
   display: none;
   margin: -12px 0 25px;
   padding: 13px 10px;
@@ -606,7 +606,7 @@ h1 {
   font-weight: 800;
   letter-spacing: 2px;
   overflow-wrap: anywhere;
-}
+} */
 
 .result-total {
   display: block;
