@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/images/favicon.png" alt="Glass Dicer Logo" width="120" />
+  <img src="assets/icon/favicon.png" alt="Glass Dicer Logo" width="120" />
   <h1>Glass Dicer</h1>
   <p>A sleek, glassmorphic dice-rolling web application with customizable scenic backgrounds and themes.</p>
   <img src="assets/screenshots/banner.jpg" alt="Glass Dicer App Preview Banner" width="850" />
