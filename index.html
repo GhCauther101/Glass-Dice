@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GLASS DICE</title>
+  <link rel="icon" type="image/png" href="assets/icon/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="card">
+    <h1>GLASS DICE</h1>
+    <p class="subtitle"></p>
+
+    <div class="status" id="status">
+        Ready to roll?
+    </div>
+
+    <div class="mode-controls">
+      <button class="mode-btn active" id="duelModeBtn">
+          ⚔ DUEL MODE
+      </button>
+
+      <button class="mode-btn" id="singleModeBtn">
+          ✦ SINGLE MODE
+      </button>
+    </div>
+
+    <div class="single-settings" id="singleSettings">
+      <label for="diceCount">NUMBER OF DICE</label>
+
+      <!-- Custom Rounded Glass Dropdown -->
+      <div class="custom-select" id="diceCount">
+        <button type="button" class="dice-select-trigger" id="diceCountTrigger" aria-expanded="false">
+          <span>4 Dice</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+
+        <ul class="dice-options-list" role="listbox">
+          <li role="option" data-value="1">1 Dice</li>
+          <li role="option" data-value="2">2 Dice</li>
+          <li role="option" data-value="3">3 Dice</li>
+          <li role="option" data-value="4" class="selected" aria-selected="true">4 Dice</li>
+          <li role="option" data-value="5">5 Dice</li>
+          <li role="option" data-value="6">6 Dice</li>
+          <li role="option" data-value="9">9 Dice</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="arena" id="duelArena">
+        <!-- PLAYER -->
+        <div class="player">
+        <span class="label">YOU</span>
+
+        <div class="scene" id="scene1">
+            <div class="bounce" id="bounce1">
+
+            <div class="camera-angle">
+                <div class="cube" id="cube1">
+
+                <div class="face f1">
+                    <span class="pip mc"></span>
+                </div>
+
+                <div class="face f2">
+                    <span class="pip tl"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                <div class="face f3">
+                    <span class="pip tl"></span>
+                    <span class="pip mc"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                <div class="face f4">
+                    <span class="pip tl"></span>
+                    <span class="pip tr"></span>
+                    <span class="pip bl"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                <div class="face f5">
+                    <span class="pip tl"></span>
+                    <span class="pip tr"></span>
+                    <span class="pip mc"></span>
+                    <span class="pip bl"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                <div class="face f6">
+                    <span class="pip tl"></span>
+                    <span class="pip tr"></span>
+                    <span class="pip ml"></span>
+                    <span class="pip mr"></span>
+                    <span class="pip bl"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                </div>
+            </div>
+            </div>
+
+            <div class="shadow"></div>
+        </div>
+        </div>
+
+        <!-- competitor -->
+        <div class="player">
+        <span class="label">COMPETITOR</span>
+
+        <div class="scene" id="scene2">
+            <div class="bounce" id="bounce2">
+
+            <div class="camera-angle">
+                <div class="cube" id="cube2">
+
+                <div class="face f1">
+                    <span class="pip mc"></span>
+                </div>
+
+                <div class="face f2">
+                    <span class="pip tl"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                <div class="face f3">
+                    <span class="pip tl"></span>
+                    <span class="pip mc"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                <div class="face f4">
+                    <span class="pip tl"></span>
+                    <span class="pip tr"></span>
+                    <span class="pip bl"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                <div class="face f5">
+                    <span class="pip tl"></span>
+                    <span class="pip tr"></span>
+                    <span class="pip mc"></span>
+                    <span class="pip bl"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                <div class="face f6">
+                    <span class="pip tl"></span>
+                    <span class="pip tr"></span>
+                    <span class="pip ml"></span>
+                    <span class="pip mr"></span>
+                    <span class="pip bl"></span>
+                    <span class="pip br"></span>
+                </div>
+
+                </div>
+            </div>
+            </div>
+
+            <div class="shadow"></div>
+        </div>
+        </div>
+
+    </div>
+
+    <!-- SINGLE MODE DICE -->
+    <div class="single-arena" id="singleArena"></div>
+
+    <!-- SINGLE MODE RESULT -->
+    <div class="result-line" id="resultLine"></div>
+
+    <button class="roll-button" id="rollBtn">
+        ✦ SHUFFLE DICE
+    </button>
+
+    <div class="color-panel">
+        <div class="color-title">CUSTOMIZE DICE LIGHTING</div>
+
+        <div class="color-options">
+
+        <button class="swatch active"
+            data-color="#8b5cf6"
+            style="background:#8b5cf6"
+            aria-label="Purple"></button>
+
+        <button class="swatch"
+            data-color="#201ddb"
+            style="background:#0400ff"
+            aria-label="Pink"></button>
+
+        <button class="swatch"
+            data-color="#06b6d4"
+            style="background:#06b6d4"
+            aria-label="Cyan"></button>        
+
+        <button class="swatch"
+            data-color="#ec4899"
+            style="background:#ec4899"
+            aria-label="Pink"></button>
+
+        <button class="swatch"
+            data-color="#22c55e"
+            style="background:#22c55e"
+            aria-label="Green"></button>
+
+        <button class="swatch"
+            data-color="#f59e0b"
+            style="background:#f59e0b"
+            aria-label="Gold"></button>
+
+        <button class="swatch"
+            data-color="#ef4444"
+            style="background:#ef4444"
+            aria-label="Red"></button>
+        </div>
+    </div>
+
+    <div class="wallpaper-section">
+      <div class="wallpaper-heading">
+        <span>BACKGROUND WALLPAPER</span>
+        <span class="wallpaper-subtitle">CHOOSE YOUR ATMOSPHERE</span>
+      </div>
+
+      <div class="wallpaper-select">
+        <button class="wallpaper-trigger" id="wallpaperTrigger">
+          <span class="wallpaper-current">
+            <span class="wallpaper-preview default-bg"></span>
+            <span>
+              <strong id="wallpaperName">Background wallpaper</strong>
+              <medium>Default</medium>
+            </span>
+          </span>
+
+        </button>
+
+        <div class="wallpaper-popup" id="wallpaperPopup">
+
+          <button class="wallpaper-option active" data-wallpaper="none">
+            <span class="wallpaper-preview default-bg"></span>
+            <span>Default</span>
+            <span class="wallpaper-check">✓</span>
+          </button>
+
+          <button class="wallpaper-option" data-wallpaper="forest">
+            <span class="wallpaper-preview forest-bg"></span>
+            <span>Forest</span>
+            <span class="wallpaper-check">✓</span>
+          </button>
+
+          <button class="wallpaper-option" data-wallpaper="mountain">
+            <span class="wallpaper-preview mountain-bg"></span>
+            <span>Mountain</span>
+            <span class="wallpaper-check">✓</span>
+          </button>
+
+          <button class="wallpaper-option" data-wallpaper="ocean">
+            <span class="wallpaper-preview ocean-bg"></span>
+            <span>Ocean</span>
+            <span class="wallpaper-check">✓</span>
+          </button>
+
+          <button class="wallpaper-option" data-wallpaper="beach">
+            <span class="wallpaper-preview beach-bg"></span>
+            <span>Beach</span>
+            <span class="wallpaper-check">✓</span>
+          </button>
+
+          <button class="wallpaper-option" data-wallpaper="city">
+            <span class="wallpaper-preview city-bg"></span>
+            <span>City</span>
+            <span class="wallpaper-check">✓</span>
+          </button>
+
+          <button class="wallpaper-option" data-wallpaper="theamed">
+            <span class="wallpaper-preview theamed-bg"></span>
+            <span>Themed</span>
+            <span class="wallpaper-check">✓</span>
+          </button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
