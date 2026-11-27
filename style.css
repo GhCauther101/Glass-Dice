@@ -105,6 +105,7 @@ h1 {
 .arena,
 .single-arena {
   cursor: pointer;
+  margin-top: 50px;
   user-select: none;
   -webkit-tap-highlight-color: transparent;
 }
@@ -135,6 +136,7 @@ h1 {
 
 /* 3D CAMERA */
 .scene {
+  margin-top: 20px;
   width: 120px;
   height: 120px;
   position: relative;
@@ -1133,7 +1135,7 @@ h1 {
 
 @media(max-width:380px) {
   .single-settings {
-    padding: 15px;
+    padding: 15px 20px;
   }
 
   .dice-count-options {
