@@ -377,7 +377,7 @@ const wallpapers = {
         "url('./assets/images/forest.png')",
 
     mountain:
-        "url('./assets/images/mountains.png')",
+        "url('./assets/images/mountain.png')",
 
     ocean:
         "url('./assets/images/ocean.png')",
